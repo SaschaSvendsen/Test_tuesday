@@ -1,0 +1,12 @@
+{
+  "hash": "de8acd6fc6208fec9413acff18fb5607",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Test Tuesday Fun\"\n\njupyterlite: true\n\n---\n\nThis is my \"second\" quarto page\n\nTo learn more about Quarto websites i can visit <https://quarto.org/docs/websites>.\n\n## Assignment 1\n\nIn this tiny assignment i want to try and import a widget and then use it to solve something simple.\n\n::: {#28089369 .cell execution_count=1}\n``` {.python .cell-code}\nfrom my_widgets import widgets\n\nwidgets.hello()\n```\n\n::: {.cell-output .cell-output-display execution_count=2}\n```\n'Hello from my widget'\n```\n:::\n:::\n\n\n---\njupyter:\n  kernelspec:\n    display_name: Python 3 (ipykernel)\n    language: python\n    name: python3\n    path: /Users/saschasvendsen/Desktop/test_tuesday/Users/saschasvendsen/Desktop/test_tuesday/.pixi/envs/default/share/jupyter/kernels/python3\n---\n",
+    "supporting": [
+      "index_files/figure-ipynb"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

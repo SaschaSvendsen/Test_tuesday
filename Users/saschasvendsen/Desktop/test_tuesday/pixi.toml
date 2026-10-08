@@ -1,0 +1,7 @@
+[workspace]
+channels = ["conda-forge"]
+platforms =["osx-arm64"]
+
+[dependencies]
+python = "3.12.*"
+jupyter = ">=1.1.1,<2"

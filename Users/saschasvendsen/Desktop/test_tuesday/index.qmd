@@ -1,0 +1,21 @@
+---
+title: "Test Tuesday Fun"
+
+jupyterlite: true
+
+---
+
+This is my "second" quarto page
+
+To learn more about Quarto websites i can visit <https://quarto.org/docs/websites>.
+
+## Assignment 1
+
+In this tiny assignment i want to try and import a widget and then use it to solve something simple.
+
+```{python}
+from my_widgets import widgets
+
+widgets.hello()
+
+```

@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Test Tuesday Fun",
+    "section": "",
+    "text": "This is my “second” quarto page\nTo learn more about Quarto websites i can visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "index.html#assignment-1",
+    "href": "index.html#assignment-1",
+    "title": "Test Tuesday Fun",
+    "section": "Assignment 1",
+    "text": "Assignment 1\nIn this tiny assignment i want to try and import a widget and then use it to solve something simple.\n\nfrom my_widgets import widgets\n\nwidgets.hello()\n\n'Hello from my widget'"
+  }
+]
